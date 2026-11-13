@@ -22,15 +22,27 @@ I enjoy the full cycle: **designing an approach → implementing it → validati
 - **Research interests:** recommender systems, human-centered AI, LLM-based ranking, preference elicitation, and multimodal personalization
 - **Current work:** [POPROX](https://poprox.ai/) — personalized news with real subscribers and field evaluations
 
+## Building POPROX: personalized news for real readers
+
+At [GroupLens Research](https://grouplens.org/), I contribute to [POPROX](https://poprox.ai/), an NSF-funded personalized-news research platform with real subscribers. The work combines recommendation algorithms, production-oriented engineering, and field studies of how readers experience personalization.
+
+- **News ranking and assembly:** Work with neural ranking (NRMS), reader-preference signals, and constraints governing how articles are selected and arranged in newsletters.
+- **LLM post-ranking and natural-language control:** Develop workflows that reorder *existing candidate articles* in response to reader preferences—without generating news. Candidate-ID validation, uniqueness, layout constraints, and deterministic fallback to the original ranker are core parts of the design.
+- **PIXU, personalized article images:** Built a CLIP-based image selector evaluated in a five-week live deployment (163 users, 5,567 newsletter deliveries). Offline improvements were promising; the live study did **not** find a statistically significant change in clicks.
+- **Entity-aware personalization:** Develop methods combining click history, topic ratings, article feedback, and explicit entity preferences. The IRB-approved study is in recruitment; randomized-field-study outcomes are **not yet available**.
+
+This is **collaborative research and engineering**. I care as much about reliability, transparent limitations, and real user outcomes as I do about modeling performance.
+
 ## Selected work
 
 | Project | What I worked on | Links |
 | --- | --- | --- |
 | **PIXU — Personalized News Images** | CLIP-based image personalization and evaluation in a live news newsletter. Research deployment: 163 users and 5,567 deliveries over five weeks. | [Code](https://github.com/Mahamudul42/pixu) |
-| **POPROX Recommender** | Research and engineering around news ranking, candidate validation, and dependable recommendation workflows. | [Code](https://github.com/Mahamudul42/poprox-recommender-clip) · [Platform](https://poprox.ai/) |
-| **POPROX Newsletter Experiments** | Newsletter interface and layout prototypes for personalized news experiences. | [Code](https://github.com/Mahamudul42/poprox_newsletter) |
+| **POPROX Recommender** | News ranking, constrained LLM post-ranking, candidate validation, and reliable fallback workflows. | [Code](https://github.com/Mahamudul42/poprox-recommender-clip) · [Platform](https://poprox.ai/) |
+| **POPROX Newsletter Experiments** | Newsletter layouts and interface prototypes for personalized news experiences. | [Code](https://github.com/Mahamudul42/poprox_newsletter) |
 | **ReviewInn** | Founder-led community/review platform using PostgreSQL, Redis, Celery, and Docker. | [Website](https://reviewinn.com/) |
 | **ResearchAR** | Research-paper and collaborator discovery using Next.js, Django, and PostgreSQL. | [Website](https://researchar.com/) |
+| **PersonaInn** | Interactive recommender-system explainers and ranking prototypes. | [Code](https://github.com/mahamudul4/personainn) · [Website](https://personainn.com/) |
 
 > Some research and product code is private or part of collaborative projects. Public links above point to available code or project sites; they are not all complete, standalone deployments.
 
@@ -45,6 +57,7 @@ I enjoy the full cycle: **designing an approach → implementing it → validati
 
 - **Teaching Recommenders to Listen:** Bidirectional Natural-Language Control for Personalized News — *ACM RecSys 2026 Doctoral Symposium*.
 - **PIXU: Personalized News Article Image Selection** — *ACM RecSys 2026 BEYOND Workshop*.
+- **Entity-Aware Newsletter Personalization** — Ongoing IRB-approved study; recruitment underway, results pending.
 
 I care about evaluation beyond offline scores: measuring the behavior of real systems, understanding user experience, and documenting when a result is exploratory or not statistically significant.
 
@@ -54,4 +67,4 @@ I’m interested in **software engineering, applied ML, and research collaborati
 
 **[Personal Website](https://mahamudul.pp.ua/)** · **[LinkedIn](https://www.linkedin.com/in/mahamudul-m/)** · **[Google Scholar](https://scholar.google.com/citations?user=_Jit0HQAAAAJ)** · **[Email](mailto:hasan181@umn.edu)**
 
-Also on [Facebook](https://www.facebook.com/mahamudul.m/) · Research platform: [POPROX](https://poprox.ai/)
+**Other GitHub account:** [@mahamudul4](https://github.com/mahamudul4) · [Facebook](https://www.facebook.com/mahamudul.m/) · Research platform: [POPROX](https://poprox.ai/)
