@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Mahamudul Hasan 👋
+# Hi, I'm Mahamudul Hasan
 
 **Software Engineer · Applied ML Researcher · PhD Candidate**  
 Building reliable, human-centered systems at the intersection of **backend engineering, recommender systems, and LLMs**.
