@@ -22,23 +22,29 @@ I enjoy the full cycle: **designing an approach → implementing it → validati
 - **Research interests:** recommender systems, human-centered AI, LLM-based ranking, preference elicitation, and multimodal personalization
 - **Current work:** [POPROX](https://poprox.ai/) — personalized news with real subscribers and field evaluations
 
-## Building POPROX: personalized news for real readers
+## POPROX — engineering across a live personalization platform
 
-At [GroupLens Research](https://grouplens.org/), I contribute to [POPROX](https://poprox.ai/), an NSF-funded personalized-news research platform with real subscribers. The work combines recommendation algorithms, production-oriented engineering, and field studies of how readers experience personalization.
+At [GroupLens Research](https://grouplens.org/), I contribute to [POPROX](https://poprox.ai/), an NSF-funded, collaborative research platform that delivers personalized news to real subscribers. My work spans **backend/data infrastructure, web applications, recommendation pipelines, shared domain models, and research experiment workflows**.
 
-- **News ranking and assembly:** Work with neural ranking (NRMS), reader-preference signals, and constraints governing how articles are selected and arranged in newsletters.
-- **LLM post-ranking and natural-language control:** Develop workflows that reorder *existing candidate articles* in response to reader preferences—without generating news. Candidate-ID validation, uniqueness, layout constraints, and deterministic fallback to the original ranker are core parts of the design.
-- **PIXU, personalized article images:** Built a CLIP-based image selector evaluated in a five-week live deployment (163 users, 5,567 newsletter deliveries). Offline improvements were promising; the live study did **not** find a statistically significant change in clicks.
-- **Entity-aware personalization:** Develop methods combining click history, topic ratings, article feedback, and explicit entity preferences. The IRB-approved study is in recruitment; randomized-field-study outcomes are **not yet available**.
+I have authored **50+ pull requests** across the POPROX repositories. A few examples of my **merged** contributions:
 
-This is **collaborative research and engineering**. I care as much about reliability, transparent limitations, and real user outcomes as I do about modeling performance.
+| Repository / area | What I contributed | Examples |
+| --- | --- | --- |
+| [**poprox-storage**](https://github.com/CCRI-POPROX/poprox-storage) | Database/schema changes for personalized preview images; entity data support; experiment opt-out logic; article-package export to Parquet/S3. | [Image schema](https://github.com/CCRI-POPROX/poprox-storage/pull/73) · [Entity storage](https://github.com/CCRI-POPROX/poprox-storage/pull/151) · [Dataset export](https://github.com/CCRI-POPROX/poprox-storage/pull/167) · [Opt-outs](https://github.com/CCRI-POPROX/poprox-storage/pull/203) |
+| [**poprox-web**](https://github.com/CCRI-POPROX/poprox-web) | Mobile API endpoints; an interactive entity search/rating interface; survey redirection for experiment recruitment. | [Mobile API](https://github.com/CCRI-POPROX/poprox-web/pull/65) · [Entity page](https://github.com/CCRI-POPROX/poprox-web/pull/143) · [Survey flow](https://github.com/CCRI-POPROX/poprox-web/pull/148) |
+| [**poprox-recommender**](https://github.com/CCRI-POPROX/poprox-recommender) | Reciprocal Rank Fusion, duplicate-safe newsletter assembly, personalized preview-image pipeline, Top News pipeline, and impression filtering. | [RRF](https://github.com/CCRI-POPROX/poprox-recommender/pull/123) · [No duplicates](https://github.com/CCRI-POPROX/poprox-recommender/pull/115) · [Image pipeline](https://github.com/CCRI-POPROX/poprox-recommender/pull/180) · [Top News](https://github.com/CCRI-POPROX/poprox-recommender/pull/266) |
+| [**poprox-concepts**](https://github.com/CCRI-POPROX/poprox-concepts) | Shared domain models for study experiences, user-profile entities, and impressed articles. | [Experience model](https://github.com/CCRI-POPROX/poprox-concepts/pull/58) · [Profile entities](https://github.com/CCRI-POPROX/poprox-concepts/pull/69) · [Impressed articles](https://github.com/CCRI-POPROX/poprox-concepts/pull/91) |
+| **Platform integration / exports** | Supported cross-repository workflows used by the POPROX platform, including database-to-Parquet/S3 article-package exports and experiment infrastructure. | [Platform export support](https://github.com/CCRI-POPROX/poprox-storage/pull/167) · [Experiment assignment safeguards](https://github.com/CCRI-POPROX/poprox-storage/pull/203) |
+
+The POPROX work also includes **LLM-based post-ranking** of existing news candidates, with validation and deterministic fallbacks; **PIXU** image personalization; and ongoing **entity-aware personalization** research. [See more authored PRs](https://github.com/pulls?q=is%3Apr+author%3AMahamudul42+org%3ACCRI-POPROX).
+
+*POPROX is a team effort. The links above document specific changes I contributed; they do not imply sole ownership of the platform. The standalone `poprox-platform` repository was not available for direct verification, so the platform-integration row links to related merged work instead.*
 
 ## Selected work
 
 | Project | What I worked on | Links |
 | --- | --- | --- |
 | **PIXU — Personalized News Images** | CLIP-based image personalization and evaluation in a live news newsletter. Research deployment: 163 users and 5,567 deliveries over five weeks. | [Code](https://github.com/Mahamudul42/pixu) |
-| **POPROX Recommender** | News ranking, constrained LLM post-ranking, candidate validation, and reliable fallback workflows. | [Code](https://github.com/Mahamudul42/poprox-recommender-clip) · [Platform](https://poprox.ai/) |
 | **POPROX Newsletter Experiments** | Newsletter layouts and interface prototypes for personalized news experiences. | [Code](https://github.com/Mahamudul42/poprox_newsletter) |
 | **ReviewInn** | Founder-led community/review platform using PostgreSQL, Redis, Celery, and Docker. | [Website](https://reviewinn.com/) |
 | **ResearchAR** | Research-paper and collaborator discovery using Next.js, Django, and PostgreSQL. | [Website](https://researchar.com/) |
