@@ -45,6 +45,7 @@ The POPROX work also includes **LLM-based post-ranking** of existing news candid
 | Project | What I worked on | Links |
 | --- | --- | --- |
 | **PIXU — Personalized News Images** | CLIP-based image personalization and evaluation in a live news newsletter. Research deployment: 163 users and 5,567 deliveries over five weeks. | [Code](https://github.com/Mahamudul42/pixu) |
+| **POPROX Entity-Aware Newsletter Experiment** | Research implementation with matched control/treatment ranking pipelines, NRMS and preference signals, entity-aware fusion, and constrained assembly of 15 unique newsletter articles. Ongoing study; results pending. | [Code](https://github.com/mahamudul4/poprox-entity-recommender) |
 | **POPROX Newsletter Experiments** | Newsletter layouts and interface prototypes for personalized news experiences. | [Code](https://github.com/Mahamudul42/poprox_newsletter) |
 | **ReviewInn** | Founder-led community/review platform using PostgreSQL, Redis, Celery, and Docker. | [Website](https://reviewinn.com/) |
 | **ResearchAR** | Research-paper and collaborator discovery using Next.js, Django, and PostgreSQL. | [Website](https://researchar.com/) |
@@ -63,7 +64,7 @@ The POPROX work also includes **LLM-based post-ranking** of existing news candid
 
 - **Teaching Recommenders to Listen:** Bidirectional Natural-Language Control for Personalized News — *ACM RecSys 2026 Doctoral Symposium*.
 - **PIXU: Personalized News Article Image Selection** — *ACM RecSys 2026 BEYOND Workshop*.
-- **Entity-Aware Newsletter Personalization** — Ongoing IRB-approved study; recruitment underway, results pending.
+- **[Entity-Aware Newsletter Personalization](https://github.com/mahamudul4/poprox-entity-recommender)** — Ongoing IRB-approved study with shared control/treatment pipeline logic. The treatment adds rated people, organizations, and places to ranking and newsletter section selection; recruitment underway and results pending.
 
 I care about evaluation beyond offline scores: measuring the behavior of real systems, understanding user experience, and documenting when a result is exploratory or not statistically significant.
 
