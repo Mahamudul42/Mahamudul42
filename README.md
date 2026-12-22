@@ -24,7 +24,7 @@ I build and study recommender systems that people can talk to: systems where rea
 
 I am a PhD candidate in Computer Science at the University of Minnesota Twin Cities, advised by Joseph A. Konstan at [GroupLens Research](https://grouplens.org/). Most of my work runs on [POPROX](https://poprox.ai/), an NSF-funded news personalization platform with real subscribers, where I build backend services, ranking pipelines, and randomized field experiments. Before Minnesota, I spent seven years teaching computer science at East West University in Dhaka.
 
-I am currently exploring **2027 research, applied ML, and software engineering internships** in recommender systems, personalization, LLMs, and human-centered AI. Feel free to write to [hasan181@umn.edu](mailto:hasan181@umn.edu).
+If you are interested in my work or would like to collaborate on recommender systems, applied ML, or backend engineering, feel free to reach out at [hasan181@umn.edu](mailto:hasan181@umn.edu).
 
 <p align="center">
   <picture>
@@ -87,8 +87,9 @@ I am currently exploring **2027 research, applied ML, and software engineering i
 
 ### Publications
 
+- **Designing HCAI Field Experiment Research Platforms: The POPROX News Experience** — K. Higley, R. Burke, M. D. Ekstrand, D. Kluver, B. Knijnenburg, E. Malthouse, **M. Hasan**, M. Iqbal, S. Parajuli, A. Satwani, Z. Sristy, R. Sun, and J. A. Konstan, *International Journal of Human-Computer Interaction*, 2027
 - **Teaching Recommenders to Listen: Bidirectional Natural-Language Control for Personalized News** — *ACM RecSys 2026 Doctoral Symposium*
-- **PIXU: Personalized News Article Image Selection** — Hasan, Kluver, Knijnenburg, Konstan, *ACM RecSys 2026 BEYOND Workshop*
+- **PIXU: Personalized News Article Image Selection** — **M. Hasan**, D. Kluver, B. Knijnenburg, and J. A. Konstan, *ACM RecSys 2026 BEYOND Workshop*
 
 ### Stack & Methods
 
