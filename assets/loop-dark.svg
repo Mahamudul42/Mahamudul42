@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="172" viewBox="0 0 880 172" role="img" aria-label="Full-loop architecture across POPROX: Preference Input, Storage and Schemas, Ranking and Models, and Live Field Studies feeding back into the system">
+  <!-- Outer Surface -->
+  <rect x="0.5" y="0.5" width="879" height="171" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Section Kicker -->
+  <text x="24" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#e06c7a">HOW MY ENGINEERING AND RESEARCH CONNECT</text>
+
+  <!-- Stage 01 -->
+  <rect x="24" y="40" width="186" height="80" rx="8" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <text x="38" y="59" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#e06c7a">01</text>
+  <text x="38" y="77" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f0f6fc">Preference Input</text>
+  <text x="38" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#9ca6b2">Plain-language feedback,</text>
+  <text x="38" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#9ca6b2">entity ratings, study UI</text>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="214" y1="80" x2="233" y2="80" stroke="#6e7681" stroke-width="1.4"/>
+  <polyline points="228,75.5 234,80 228,84.5" fill="none" stroke="#6e7681" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 02 -->
+  <rect x="239" y="40" width="186" height="80" rx="8" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <text x="253" y="59" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#e06c7a">02</text>
+  <text x="253" y="77" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f0f6fc">Storage &amp; Data</text>
+  <text x="253" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#9ca6b2">Schemas, domain models,</text>
+  <text x="253" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#9ca6b2">opt-outs, Parquet/S3</text>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="429" y1="80" x2="448" y2="80" stroke="#6e7681" stroke-width="1.4"/>
+  <polyline points="443,75.5 449,80 443,84.5" fill="none" stroke="#6e7681" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 03 -->
+  <rect x="454" y="40" width="186" height="80" rx="8" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <text x="468" y="59" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#e06c7a">03</text>
+  <text x="468" y="77" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f0f6fc">Ranking &amp; Models</text>
+  <text x="468" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#9ca6b2">NRMS, RRF, LLM control,</text>
+  <text x="468" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#9ca6b2">CLIP image selection</text>
+
+  <!-- Connector 3 -> 4 -->
+  <line x1="644" y1="80" x2="663" y2="80" stroke="#6e7681" stroke-width="1.4"/>
+  <polyline points="658,75.5 664,80 658,84.5" fill="none" stroke="#6e7681" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 04 -->
+  <rect x="669" y="40" width="187" height="80" rx="8" fill="#291a1f" stroke="#6e353f" stroke-width="1"/>
+  <text x="683" y="59" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#e06c7a">04</text>
+  <text x="683" y="77" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f0f6fc">Live Field Studies</text>
+  <text x="683" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#d2b4b8">Randomized trials with</text>
+  <text x="683" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#d2b4b8">real POPROX subscribers</text>
+
+  <!-- Closed Feedback Return Loop -->
+  <path d="M 762 120 L 762 140 Q 762 146 756 146 L 123 146 Q 117 146 117 140 L 117 125" fill="none" stroke="#e06c7a" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.72"/>
+  <polyline points="112.5,129.5 117,124 121.5,129.5" fill="none" stroke="#e06c7a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
+
+  <!-- Centered Loop Label Pill -->
+  <rect x="256" y="135" width="368" height="22" rx="11" fill="#161b22"/>
+  <text x="440" y="150" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e">Closed loop: report what changed, measure impact, refine models</text>
+</svg>

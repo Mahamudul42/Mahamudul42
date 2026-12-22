@@ -1,77 +1,122 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+    <img alt="Mahamudul Hasan — CS PhD Candidate, Software Engineer, and Applied ML Researcher at GroupLens Research, University of Minnesota" src="./assets/header-light.svg" width="100%" />
+  </picture>
+</p>
 
-# Hi, I'm Mahamudul Hasan
+<p align="center">
+  <a href="https://mahamudul.pp.ua/"><strong>Portfolio</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://scholar.google.com/citations?user=_Jit0HQAAAAJ"><strong>Google Scholar</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/mahamudul-m/"><strong>LinkedIn</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+author%3AMahamudul42+org%3ACCRI-POPROX&type=pullrequests"><strong>POPROX PRs</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:hasan181@umn.edu"><strong>hasan181@umn.edu</strong></a>
+</p>
 
-**Software Engineer · Applied ML Researcher · PhD Candidate**  
-Building reliable, human-centered systems at the intersection of **backend engineering, recommender systems, and LLMs**.
+---
 
-[![Website](https://img.shields.io/badge/Website-Portfolio-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://mahamudul.pp.ua/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahamudul-m/)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Publications-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=_Jit0HQAAAAJ)
-[![Email](https://img.shields.io/badge/Email-Contact_me-555555?style=flat-square&logo=gmail&logoColor=white)](mailto:hasan181@umn.edu)
+I build and study recommender systems that people can talk to: systems where readers say what they want in their own words, and the system acts on it and reports back on what changed.
 
-</div>
+I am a PhD candidate in Computer Science at the University of Minnesota Twin Cities, advised by Joseph A. Konstan at [GroupLens Research](https://grouplens.org/). Most of my work runs on [POPROX](https://poprox.ai/), an NSF-funded news personalization platform with real subscribers, where I build backend services, ranking pipelines, and randomized field experiments. Before Minnesota, I spent seven years teaching computer science at East West University in Dhaka.
 
-## About me
+I am currently exploring **2027 research, applied ML, and software engineering internships** in recommender systems, personalization, LLMs, and human-centered AI. Feel free to write to [hasan181@umn.edu](mailto:hasan181@umn.edu).
 
-I'm a PhD candidate in **Computer Science & Engineering at the University of Minnesota Twin Cities**, working with **GroupLens Research**. My focus is on making personalization systems more useful, controllable, and trustworthy—and on the engineering needed to run them reliably for real users.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/loop-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/loop-light.svg" />
+    <img alt="How my engineering and research connect across POPROX: Preference Input, Storage and Data, Ranking and Models, and Live Field Studies" src="./assets/loop-light.svg" width="100%" />
+  </picture>
+</p>
 
-I enjoy the full cycle: **designing an approach → implementing it → validating behavior → evaluating impact**. I also build backend and full-stack products outside my research.
+### Selected Work
 
-- **Engineering interests:** backend services, APIs, performance, reliability, and scalable ML systems
-- **Research interests:** recommender systems, human-centered AI, LLM-based ranking, preference elicitation, and multimodal personalization
-- **Current work:** [POPROX](https://poprox.ai/) — personalized news with real subscribers and field evaluations
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://poprox.ai/">POPROX Platform Engineering</a></strong><br/>
+      <sub>NSF-funded news personalization platform · GroupLens</sub>
+      <p>
+        I work across POPROX's storage layer, web APIs, domain models, and recommendation pipelines. My work includes Reciprocal Rank Fusion, duplicate-safe newsletter assembly, LLM post-ranking with deterministic fallbacks, and Parquet/S3 dataset exports.
+      </p>
+      <p>
+        <strong>64 pull requests authored (41 merged)</strong> across the <code>CCRI-POPROX</code> repositories.<br/>
+        <a href="https://github.com/search?q=is%3Apr+author%3AMahamudul42+org%3ACCRI-POPROX&type=pullrequests">Browse authored PRs</a> · <a href="https://poprox.ai/">Platform site</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Mahamudul42/pixu">PIXU: Personalized News Images</a></strong><br/>
+      <sub>CLIP-based visual preference modeling · Live field deployment</sub>
+      <p>
+        A post-ranker that learns a reader's visual preferences from click history and selects one preview image per article without altering article ranking. Reached <strong>68.1% accuracy (AUC 0.783)</strong> on MIND-Large versus 35.7% for popularity and 63.0% for the best classical baseline.
+      </p>
+      <p>
+        Deployed on POPROX for five weeks across <strong>163 users and 5,567 deliveries</strong>.<br/>
+        <a href="https://github.com/Mahamudul42/pixu">Repository</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Mahamudul42/earn">EARN</a> &amp; <a href="https://github.com/mahamudul4/poprox-entity-recommender">Entity-Aware News</a></strong><br/>
+      <sub>Preference elicitation &amp; multi-signal ranking</sub>
+      <p>
+        <strong>EARN</strong> is a study platform where readers write open-ended feedback on personalized newsletters under three elicitation conditions, scored on a five-dimension actionability rubric. The <strong>entity-aware recommender</strong> fuses NRMS click scores, topic ratings, article feedback, and entity preferences via reliability-weighted RRF into 15-article newsletters.
+      </p>
+      <p>
+        <a href="https://github.com/Mahamudul42/earn">EARN code</a> · <a href="https://github.com/mahamudul4/poprox-entity-recommender">Entity recommender</a> · <a href="https://github.com/Mahamudul42/poprox_newsletter">Newsletter prototypes</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Independent Products</strong><br/>
+      <sub>Full-stack tools built outside research</sub>
+      <p>
+        <strong><a href="https://reviewinn.com/">ReviewInn</a></strong> — Community review platform with interest- and follow-based discovery (PostgreSQL, Redis, Celery, Docker).
+      </p>
+      <p>
+        <strong><a href="https://researchar.com/">ResearchAR</a></strong> — Research paper and collaborator discovery built on OpenAlex metadata (Next.js, Django, PostgreSQL).
+      </p>
+      <p>
+        <strong><a href="https://personainn.com/">PersonaInn</a></strong> — Interactive explainers and small prototypes for BM25, BPR, two-tower retrieval, MMR, and IPS (<a href="https://github.com/mahamudul4/personainn">Code</a>).
+      </p>
+    </td>
+  </tr>
+</table>
 
-## POPROX — engineering across a live personalization platform
+<details>
+<summary><strong>Selected merged pull requests on CCRI-POPROX</strong></summary>
+<br/>
 
-At [GroupLens Research](https://grouplens.org/), I contribute to [POPROX](https://poprox.ai/), an NSF-funded, collaborative research platform that delivers personalized news to real subscribers. My work spans **backend/data infrastructure, web applications, recommendation pipelines, shared domain models, and research experiment workflows**.
-
-I have authored **50+ pull requests** across the POPROX repositories. A few examples of my **merged** contributions:
-
-| Repository / area | What I contributed | Examples |
+| Repository | Areas I worked on | Merged PRs |
 | --- | --- | --- |
-| [**poprox-storage**](https://github.com/CCRI-POPROX/poprox-storage) | Database/schema changes for personalized preview images; entity data support; experiment opt-out logic; article-package export to Parquet/S3. | [Image schema](https://github.com/CCRI-POPROX/poprox-storage/pull/73) · [Entity storage](https://github.com/CCRI-POPROX/poprox-storage/pull/151) · [Dataset export](https://github.com/CCRI-POPROX/poprox-storage/pull/167) · [Opt-outs](https://github.com/CCRI-POPROX/poprox-storage/pull/203) |
-| [**poprox-web**](https://github.com/CCRI-POPROX/poprox-web) | Mobile API endpoints; an interactive entity search/rating interface; survey redirection for experiment recruitment. | [Mobile API](https://github.com/CCRI-POPROX/poprox-web/pull/65) · [Entity page](https://github.com/CCRI-POPROX/poprox-web/pull/143) · [Survey flow](https://github.com/CCRI-POPROX/poprox-web/pull/148) |
-| [**poprox-recommender**](https://github.com/CCRI-POPROX/poprox-recommender) | Reciprocal Rank Fusion, duplicate-safe newsletter assembly, personalized preview-image pipeline, Top News pipeline, and impression filtering. | [RRF](https://github.com/CCRI-POPROX/poprox-recommender/pull/123) · [No duplicates](https://github.com/CCRI-POPROX/poprox-recommender/pull/115) · [Image pipeline](https://github.com/CCRI-POPROX/poprox-recommender/pull/180) · [Top News](https://github.com/CCRI-POPROX/poprox-recommender/pull/266) |
-| [**poprox-concepts**](https://github.com/CCRI-POPROX/poprox-concepts) | Shared domain models for study experiences, user-profile entities, and impressed articles. | [Experience model](https://github.com/CCRI-POPROX/poprox-concepts/pull/58) · [Profile entities](https://github.com/CCRI-POPROX/poprox-concepts/pull/69) · [Impressed articles](https://github.com/CCRI-POPROX/poprox-concepts/pull/91) |
-| **Platform integration / exports** | Supported cross-repository workflows used by the POPROX platform, including database-to-Parquet/S3 article-package exports and experiment infrastructure. | [Platform export support](https://github.com/CCRI-POPROX/poprox-storage/pull/167) · [Experiment assignment safeguards](https://github.com/CCRI-POPROX/poprox-storage/pull/203) |
+| [**poprox-recommender**](https://github.com/CCRI-POPROX/poprox-recommender) | Reciprocal Rank Fusion, duplicate-safe newsletter assembly, personalized image pipeline, Top News pipeline, impression filtering | [#115](https://github.com/CCRI-POPROX/poprox-recommender/pull/115) · [#123](https://github.com/CCRI-POPROX/poprox-recommender/pull/123) · [#180](https://github.com/CCRI-POPROX/poprox-recommender/pull/180) · [#266](https://github.com/CCRI-POPROX/poprox-recommender/pull/266) |
+| [**poprox-storage**](https://github.com/CCRI-POPROX/poprox-storage) | Preview-image and entity database schemas, experiment opt-out safeguards, Parquet/S3 article-package exports | [#73](https://github.com/CCRI-POPROX/poprox-storage/pull/73) · [#151](https://github.com/CCRI-POPROX/poprox-storage/pull/151) · [#167](https://github.com/CCRI-POPROX/poprox-storage/pull/167) · [#203](https://github.com/CCRI-POPROX/poprox-storage/pull/203) |
+| [**poprox-web**](https://github.com/CCRI-POPROX/poprox-web) | Mobile API endpoints, interactive entity search and rating page, survey redirect flows for experiment recruitment | [#65](https://github.com/CCRI-POPROX/poprox-web/pull/65) · [#143](https://github.com/CCRI-POPROX/poprox-web/pull/143) · [#148](https://github.com/CCRI-POPROX/poprox-web/pull/148) |
+| [**poprox-concepts**](https://github.com/CCRI-POPROX/poprox-concepts) | Shared domain models for study experiences, user-profile entities, and impressed articles | [#58](https://github.com/CCRI-POPROX/poprox-concepts/pull/58) · [#69](https://github.com/CCRI-POPROX/poprox-concepts/pull/69) · [#91](https://github.com/CCRI-POPROX/poprox-concepts/pull/91) |
 
-The POPROX work also includes **LLM-based post-ranking** of existing news candidates, with validation and deterministic fallbacks; **PIXU** image personalization; and ongoing **entity-aware personalization** research. [See more authored PRs](https://github.com/pulls?q=is%3Apr+author%3AMahamudul42+org%3ACCRI-POPROX).
+<sub>POPROX is a collaborative GroupLens effort; the links above highlight specific changes I contributed.</sub>
 
-*POPROX is a team effort. The links above document specific changes I contributed; they do not imply sole ownership of the platform. The standalone `poprox-platform` repository was not available for direct verification, so the platform-integration row links to related merged work instead.*
+</details>
 
-## Selected work
+### Publications
 
-| Project | What I worked on | Links |
-| --- | --- | --- |
-| **PIXU — Personalized News Images** | CLIP-based image personalization and evaluation in a live news newsletter. Research deployment: 163 users and 5,567 deliveries over five weeks. | [Code](https://github.com/Mahamudul42/pixu) |
-| **POPROX Entity-Aware Newsletter Experiment** | Research implementation with matched control/treatment ranking pipelines, NRMS and preference signals, entity-aware fusion, and constrained assembly of 15 unique newsletter articles. Ongoing study; results pending. | [Code](https://github.com/mahamudul4/poprox-entity-recommender) |
-| **POPROX Newsletter Experiments** | Newsletter layouts and interface prototypes for personalized news experiences. | [Code](https://github.com/Mahamudul42/poprox_newsletter) |
-| **ReviewInn** | Founder-led community/review platform using PostgreSQL, Redis, Celery, and Docker. | [Website](https://reviewinn.com/) |
-| **ResearchAR** | Research-paper and collaborator discovery using Next.js, Django, and PostgreSQL. | [Website](https://researchar.com/) |
-| **PersonaInn** | Interactive recommender-system explainers and ranking prototypes. | [Code](https://github.com/mahamudul4/personainn) · [Website](https://personainn.com/) |
+- **Teaching Recommenders to Listen: Bidirectional Natural-Language Control for Personalized News** — *ACM RecSys 2026 Doctoral Symposium*
+- **PIXU: Personalized News Article Image Selection** — Hasan, Kluver, Knijnenburg, Konstan, *ACM RecSys 2026 BEYOND Workshop*
 
-> Some research and product code is private or part of collaborative projects. Public links above point to available code or project sites; they are not all complete, standalone deployments.
+### Stack & Methods
 
-## Technologies I work with
+| Area | Tools & Focus |
+| --- | --- |
+| **Languages** | Python, Java, C/C++, TypeScript, SQL |
+| **Backend & Data** | Django, Next.js, REST APIs, PostgreSQL, Redis, Celery, Docker, Parquet / S3, Linux |
+| **ML & Ranking** | PyTorch, Transformers, CLIP, scikit-learn, Pandas, NumPy |
+| **Evaluation** | Offline ranking metrics, A/B testing, randomized field studies, user-study rubrics |
 
-**Languages:** Python · Java · C/C++ · SQL  
-**Backend & infrastructure:** Django · REST APIs · PostgreSQL · Redis · Celery · Docker · Linux · Git  
-**ML & data:** PyTorch · scikit-learn · Transformers · CLIP · Pandas · NumPy  
-**Methods:** recommendation and ranking · A/B testing · randomized field studies · offline/online evaluation
+---
 
-## Selected research
-
-- **Teaching Recommenders to Listen:** Bidirectional Natural-Language Control for Personalized News — *ACM RecSys 2026 Doctoral Symposium*.
-- **PIXU: Personalized News Article Image Selection** — *ACM RecSys 2026 BEYOND Workshop*.
-- **[Entity-Aware Newsletter Personalization](https://github.com/mahamudul4/poprox-entity-recommender)** — Ongoing IRB-approved study with shared control/treatment pipeline logic. The treatment adds rated people, organizations, and places to ranking and newsletter section selection; recruitment underway and results pending.
-
-I care about evaluation beyond offline scores: measuring the behavior of real systems, understanding user experience, and documenting when a result is exploratory or not statistically significant.
-
-## Let's connect
-
-I’m interested in **software engineering, applied ML, and research collaborations**—especially projects where strong engineering makes intelligent systems more dependable and useful.
-
-**[Personal Website](https://mahamudul.pp.ua/)** · **[LinkedIn](https://www.linkedin.com/in/mahamudul-m/)** · **[Google Scholar](https://scholar.google.com/citations?user=_Jit0HQAAAAJ)** · **[Email](mailto:hasan181@umn.edu)**
-
-**Other GitHub account:** [@mahamudul4](https://github.com/mahamudul4) · [Facebook](https://www.facebook.com/mahamudul.m/) · Research platform: [POPROX](https://poprox.ai/)
+<sub>Also on GitHub as <a href="https://github.com/mahamudul4">@mahamudul4</a> · More about my research and teaching at <a href="https://mahamudul.pp.ua/">mahamudul.pp.ua</a></sub>

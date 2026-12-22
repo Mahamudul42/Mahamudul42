@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="214" viewBox="0 0 880 214" role="img" aria-label="Mahamudul Hasan — CS PhD Candidate, Software Engineer, and Applied ML Researcher at GroupLens Research, University of Minnesota">
+  <defs>
+    <linearGradient id="bgLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faf7f5"/>
+      <stop offset="100%" stop-color="#f5efec"/>
+    </linearGradient>
+    <pattern id="dotsLight" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#d9cfc9" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <!-- Card Surface -->
+  <rect x="0.5" y="0.5" width="879" height="213" rx="12" fill="url(#bgLight)" stroke="#e4dbd6" stroke-width="1"/>
+
+  <!-- Subtle Right Dot Field -->
+  <rect x="612" y="16" width="250" height="182" rx="8" fill="url(#dotsLight)" opacity="0.7"/>
+
+  <!-- Left Editorial Accent Bar -->
+  <rect x="1" y="24" width="4" height="166" rx="2" fill="#8a1c2b"/>
+
+  <!-- Typography Column -->
+  <text x="38" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#8a1c2b">GROUPLENS RESEARCH  ·  UNIVERSITY OF MINNESOTA</text>
+
+  <text x="38" y="88" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" letter-spacing="-0.4" fill="#1a1a1a">Mahamudul Hasan</text>
+
+  <text x="38" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#3a3634">PhD Candidate in Computer Science  ·  Software Engineer  ·  Applied ML</text>
+
+  <text x="38" y="139" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#59534f">Recommender systems people can steer in plain language,</text>
+  <text x="38" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#59534f">backed by production ranking pipelines and live field studies.</text>
+
+  <!-- Subtle Metadata Divider -->
+  <line x1="38" y1="175" x2="588" y2="175" stroke="#e4dbd6" stroke-width="1"/>
+  <text x="38" y="194" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#736b66">Minneapolis, MN  ·  Advised by Joseph A. Konstan  ·  POPROX</text>
+
+  <!-- Right Minimalist Graphic: Signal Fusion to Ranked Feed -->
+  <!-- Input Signal Nodes -->
+  <circle cx="642" cy="62" r="4.5" fill="#8a1c2b"/>
+  <circle cx="642" cy="62" r="8.5" fill="none" stroke="#8a1c2b" stroke-width="1" opacity="0.3"/>
+
+  <circle cx="642" cy="102" r="4" fill="#7c736d"/>
+  <circle cx="642" cy="142" r="4" fill="#a89e97"/>
+
+  <!-- Curved Fusion Paths -->
+  <path d="M 651 62 C 680 62, 682 48, 706 48" fill="none" stroke="#8a1c2b" stroke-width="1.6"/>
+  <path d="M 647 102 C 676 102, 680 48, 706 48" fill="none" stroke="#8a1c2b" stroke-width="1" stroke-dasharray="3 3" opacity="0.5"/>
+  <path d="M 647 102 C 676 102, 680 84, 706 84" fill="none" stroke="#8c837d" stroke-width="1.2"/>
+  <path d="M 647 142 C 676 142, 680 120, 706 120" fill="none" stroke="#a89e97" stroke-width="1.1"/>
+  <path d="M 647 142 C 678 142, 684 156, 706 156" fill="none" stroke="#bfb6b0" stroke-width="1" stroke-dasharray="2 3"/>
+
+  <!-- Ranked Feed Rows -->
+  <!-- Row 1 (Steered Top Result) -->
+  <rect x="708" y="34" width="136" height="28" rx="6" fill="#f7eaec" stroke="#c98c95" stroke-width="1"/>
+  <rect x="708" y="39" width="3.5" height="18" rx="1.75" fill="#8a1c2b"/>
+  <rect x="720" y="42" width="84" height="4.5" rx="2.25" fill="#8a1c2b" opacity="0.85"/>
+  <rect x="720" y="51" width="56" height="3.5" rx="1.75" fill="#8a1c2b" opacity="0.38"/>
+  <circle cx="831" cy="48" r="3" fill="#8a1c2b"/>
+
+  <!-- Row 2 -->
+  <rect x="708" y="70" width="136" height="28" rx="6" fill="#ffffff" stroke="#e2d9d3" stroke-width="1"/>
+  <rect x="720" y="78" width="92" height="4.5" rx="2.25" fill="#57514d" opacity="0.7"/>
+  <rect x="720" y="87" width="64" height="3.5" rx="1.75" fill="#8c837d" opacity="0.4"/>
+
+  <!-- Row 3 -->
+  <rect x="708" y="106" width="136" height="28" rx="6" fill="#ffffff" stroke="#e6ded9" stroke-width="1"/>
+  <rect x="720" y="114" width="76" height="4.5" rx="2.25" fill="#6f6863" opacity="0.55"/>
+  <rect x="720" y="123" width="52" height="3.5" rx="1.75" fill="#a09790" opacity="0.4"/>
+
+  <!-- Row 4 -->
+  <rect x="708" y="142" width="136" height="28" rx="6" fill="#fdfbfa" stroke="#ebe4df" stroke-width="1"/>
+  <rect x="720" y="150" width="64" height="4.5" rx="2.25" fill="#8c837d" opacity="0.45"/>
+  <rect x="720" y="159" width="44" height="3.5" rx="1.75" fill="#b5aca6" opacity="0.4"/>
+
+  <!-- Subtle Graphic Caption -->
+  <text x="742" y="188" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.8" fill="#8a7f79">SIGNALS  →  RANKED FEED</text>
+</svg>
