@@ -41,8 +41,8 @@ If you are interested in my work or would like to collaborate on recommender sys
     <td width="50%" valign="top">
       <strong><a href="https://poprox.ai/">POPROX</a> &amp; <a href="https://movielens.org/">MovieLens</a></strong><br/>
       <sub>Live personalization platforms · GroupLens Research</sub><br/><br/>
-      I work on GroupLens's live recommender platforms, <strong>POPROX</strong> and <strong>MovieLens</strong>. On POPROX, my work spans storage schemas, web APIs, domain models, Reciprocal Rank Fusion, duplicate-safe newsletter assembly, LLM post-ranking with fallbacks, and Parquet/S3 exports.<br/><br/>
-      <strong>64 pull requests authored (41 merged)</strong> across POPROX.<br/>
+      On <strong>POPROX</strong>, I work across storage schemas, web APIs, domain models, Reciprocal Rank Fusion, duplicate-safe newsletter assembly, LLM post-ranking with fallbacks, and Parquet/S3 exports (<strong>64 PRs authored, 41 merged</strong>).<br/><br/>
+      On <strong>MovieLens</strong>, I work on study recruitment and communication infrastructure across Java, TypeScript, Python, and MySQL: frontpage recruitment banners, email API and notification opt-out fixes with fail-closed consent checks, a resumable bulk-invite CLI, and SQL cohort queries.<br/><br/>
       <a href="https://github.com/search?q=is%3Apr+author%3AMahamudul42+org%3ACCRI-POPROX&type=pullrequests">Browse POPROX PRs</a> · <a href="https://poprox.ai/">POPROX</a> · <a href="https://movielens.org/">MovieLens</a>
     </td>
     <td width="50%" valign="top">
@@ -100,7 +100,7 @@ If you are interested in my work or would like to collaborate on recommender sys
   </tr>
   <tr>
     <td><strong>Backend &amp; Data</strong></td>
-    <td>Django, Next.js, REST APIs, PostgreSQL, Redis, Celery, Docker, Parquet / S3, Linux</td>
+    <td>Django, Next.js, REST APIs, PostgreSQL, MySQL, Redis, Celery, Docker, Parquet / S3, Linux</td>
   </tr>
   <tr>
     <td><strong>ML &amp; Ranking</strong></td>
