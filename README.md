@@ -22,7 +22,7 @@
 
 I build and study recommender systems that people can talk to: systems where readers say what they want in their own words, and the system acts on it and reports back on what changed.
 
-I am a PhD candidate in Computer Science at the University of Minnesota Twin Cities, advised by Joseph A. Konstan at [GroupLens Research](https://grouplens.org/). Most of my work runs on [POPROX](https://poprox.ai/), an NSF-funded news personalization platform with real subscribers, where I build backend services, ranking pipelines, and randomized field experiments. Before Minnesota, I spent seven years teaching computer science at East West University in Dhaka.
+I am a PhD candidate in Computer Science at the University of Minnesota Twin Cities, advised by Joseph A. Konstan at [GroupLens Research](https://grouplens.org/). I work on [POPROX](https://poprox.ai/) (an NSF-funded personalized news platform) and [MovieLens](https://movielens.org/), building backend services, ranking pipelines, and randomized field experiments with real users. Before Minnesota, I spent seven years teaching computer science at East West University in Dhaka.
 
 If you are interested in my work or would like to collaborate on recommender systems, applied ML, or backend engineering, feel free to reach out at [hasan181@umn.edu](mailto:hasan181@umn.edu).
 
@@ -39,11 +39,11 @@ If you are interested in my work or would like to collaborate on recommender sys
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://poprox.ai/">POPROX Platform Engineering</a></strong><br/>
-      <sub>NSF-funded news personalization platform · GroupLens</sub><br/><br/>
-      I work across POPROX's storage layer, web APIs, domain models, and recommendation pipelines. Contributions include Reciprocal Rank Fusion, duplicate-safe newsletter assembly, LLM post-ranking with deterministic fallbacks, and Parquet/S3 dataset exports.<br/><br/>
+      <strong><a href="https://poprox.ai/">POPROX</a> &amp; <a href="https://movielens.org/">MovieLens</a></strong><br/>
+      <sub>Live personalization platforms · GroupLens Research</sub><br/><br/>
+      I work on GroupLens's live recommender platforms, <strong>POPROX</strong> and <strong>MovieLens</strong>. On POPROX, my work spans storage schemas, web APIs, domain models, Reciprocal Rank Fusion, duplicate-safe newsletter assembly, LLM post-ranking with fallbacks, and Parquet/S3 exports.<br/><br/>
       <strong>64 pull requests authored (41 merged)</strong> across POPROX.<br/>
-      <a href="https://github.com/search?q=is%3Apr+author%3AMahamudul42+org%3ACCRI-POPROX&type=pullrequests">Browse authored PRs</a> · <a href="https://poprox.ai/">Platform site</a>
+      <a href="https://github.com/search?q=is%3Apr+author%3AMahamudul42+org%3ACCRI-POPROX&type=pullrequests">Browse POPROX PRs</a> · <a href="https://poprox.ai/">POPROX</a> · <a href="https://movielens.org/">MovieLens</a>
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/Mahamudul42/pixu">PIXU: Personalized News Images</a></strong><br/>

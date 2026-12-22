@@ -30,7 +30,7 @@
 
   <!-- Subtle Metadata Divider -->
   <line x1="38" y1="175" x2="588" y2="175" stroke="#e4dbd6" stroke-width="1"/>
-  <text x="38" y="194" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#736b66">Minneapolis, MN  ·  Advised by Joseph A. Konstan  ·  POPROX</text>
+  <text x="38" y="194" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#736b66">Minneapolis, MN  ·  Advised by Joseph A. Konstan  ·  POPROX &amp; MovieLens</text>
 
   <!-- Right Minimalist Graphic: Signal Fusion to Ranked Feed -->
   <!-- Input Signal Nodes -->

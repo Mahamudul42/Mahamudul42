@@ -42,8 +42,8 @@
   <rect x="669" y="40" width="187" height="80" rx="8" fill="#f7eaec" stroke="#d4a0a8" stroke-width="1"/>
   <text x="683" y="59" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#8a1c2b">04</text>
   <text x="683" y="77" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1a1a1a">Live Field Studies</text>
-  <text x="683" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#4f3b3e">Randomized trials with</text>
-  <text x="683" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#4f3b3e">real POPROX subscribers</text>
+  <text x="683" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#4f3b3e">Randomized trials on</text>
+  <text x="683" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#4f3b3e">POPROX &amp; MovieLens</text>
 
   <!-- Closed Feedback Return Loop -->
   <path d="M 762 120 L 762 140 Q 762 146 756 146 L 123 146 Q 117 146 117 140 L 117 125" fill="none" stroke="#8a1c2b" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.72"/>
