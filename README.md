@@ -34,17 +34,26 @@ If you are interested in my work or would like to collaborate on recommender sys
   </picture>
 </p>
 
-### Selected Work
+### Selected Research & Engineering
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://poprox.ai/">POPROX</a> &amp; <a href="https://movielens.org/">MovieLens</a></strong><br/>
-      <sub>Live personalization platforms · GroupLens Research</sub><br/><br/>
-      On <strong>POPROX</strong>, I work across storage schemas, web APIs, domain models, Reciprocal Rank Fusion, duplicate-safe newsletter assembly, LLM post-ranking with fallbacks, and Parquet/S3 exports (<strong>64 PRs authored, 41 merged</strong>).<br/><br/>
-      On <strong>MovieLens</strong>, I work on study recruitment and communication infrastructure across Java, TypeScript, Python, and MySQL: frontpage recruitment banners, email API and notification opt-out fixes with fail-closed consent checks, a resumable bulk-invite CLI, and SQL cohort queries.<br/><br/>
-      <a href="https://github.com/search?q=is%3Apr+author%3AMahamudul42+org%3ACCRI-POPROX&type=pullrequests">Browse POPROX PRs</a> · <a href="https://poprox.ai/">POPROX</a> · <a href="https://movielens.org/">MovieLens</a>
+      <strong><a href="https://poprox.ai/">POPROX Platform Engineering</a></strong><br/>
+      <sub>NSF-funded news personalization platform · GroupLens</sub><br/><br/>
+      I work across POPROX's storage schemas, web APIs, domain models, and recommendation pipelines. Contributions include Reciprocal Rank Fusion, duplicate-safe newsletter assembly, LLM post-ranking with deterministic fallbacks, experiment opt-out safeguards, and Parquet/S3 dataset exports.<br/><br/>
+      <strong>64 pull requests authored (41 merged)</strong> across POPROX.<br/>
+      <a href="https://github.com/search?q=is%3Apr+author%3AMahamudul42+org%3ACCRI-POPROX&type=pullrequests">Browse authored PRs</a> · <a href="https://poprox.ai/">Platform site</a>
     </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://movielens.org/">MovieLens: LLM Discovery &amp; Platform Engineering</a></strong><br/>
+      <sub>Live movie recommender · Java/Play, Angular, Python, MySQL</sub><br/><br/>
+      Building a natural-language movie explorer inside MovieLens combining dense catalog retrieval (BGE embeddings over ML-25M), LLM reranking and explanations, and blinded-arm evaluation, alongside ML-25M simulation studies on how preference-fit explanations transfer to downstream training feedback.<br/><br/>
+      Also contribute to platform operations: frontpage study recruitment banners, fail-closed email consent and notification opt-out fixes, a resumable bulk-invite CLI, and SQL cohort queries.<br/>
+      <a href="https://movielens.org/">movielens.org</a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/Mahamudul42/pixu">PIXU: Personalized News Images</a></strong><br/>
       <sub>CLIP-based visual preference modeling · Live field deployment</sub><br/><br/>
@@ -52,20 +61,11 @@ If you are interested in my work or would like to collaborate on recommender sys
       Deployed on POPROX for five weeks across <strong>163 users and 5,567 deliveries</strong>.<br/>
       <a href="https://github.com/Mahamudul42/pixu">Repository</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/Mahamudul42/earn">EARN</a> &amp; <a href="https://github.com/mahamudul4/poprox-entity-recommender">Entity-Aware News</a></strong><br/>
       <sub>Preference elicitation &amp; multi-signal ranking</sub><br/><br/>
       <strong>EARN</strong> is a study platform where readers write open-ended feedback on personalized newsletters under three prompting conditions, scored on a five-dimension actionability rubric. The <strong>entity-aware recommender</strong> combines NRMS click scores, topic ratings, article feedback, and entity preferences via reliability-weighted RRF into 15-article newsletters.<br/><br/>
       <a href="https://github.com/Mahamudul42/earn">EARN code</a> · <a href="https://github.com/mahamudul4/poprox-entity-recommender">Entity recommender</a> · <a href="https://github.com/Mahamudul42/poprox_newsletter">Newsletter prototypes</a>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Independent Products</strong><br/>
-      <sub>Full-stack tools built outside research</sub><br/><br/>
-      <strong><a href="https://reviewinn.com/">ReviewInn</a></strong> — Community review platform with interest- and follow-based discovery (PostgreSQL, Redis, Celery, Docker).<br/><br/>
-      <strong><a href="https://researchar.com/">ResearchAR</a></strong> — Paper and collaborator discovery built on OpenAlex metadata (Next.js, Django, PostgreSQL).<br/><br/>
-      <strong><a href="https://personainn.com/">PersonaInn</a></strong> — Interactive explainers and prototypes for BM25, BPR, two-tower retrieval, MMR, and IPS (<a href="https://github.com/mahamudul4/personainn">Code</a>).
     </td>
   </tr>
 </table>
@@ -85,6 +85,12 @@ If you are interested in my work or would like to collaborate on recommender sys
 
 </details>
 
+### Independent Products
+
+- **[ReviewInn](https://reviewinn.com/)** — Community review platform with interest- and follow-based discovery (PostgreSQL, Redis, Celery, Docker).
+- **[ResearchAR](https://researchar.com/)** — Paper and collaborator discovery built on OpenAlex metadata (Next.js, Django, PostgreSQL).
+- **[PersonaInn](https://personainn.com/)** — Interactive explainers and prototypes for BM25, BPR, two-tower retrieval, MMR, and IPS ([Code](https://github.com/mahamudul4/personainn)).
+
 ### Publications
 
 - **Designing HCAI Field Experiment Research Platforms: The POPROX News Experience** — K. Higley, R. Burke, M. D. Ekstrand, D. Kluver, B. Knijnenburg, E. Malthouse, **M. Hasan**, M. Iqbal, S. Parajuli, A. Satwani, Z. Sristy, R. Sun, and J. A. Konstan, *International Journal of Human-Computer Interaction*, 2027
@@ -100,11 +106,11 @@ If you are interested in my work or would like to collaborate on recommender sys
   </tr>
   <tr>
     <td><strong>Backend &amp; Data</strong></td>
-    <td>Django, Next.js, REST APIs, PostgreSQL, MySQL, Redis, Celery, Docker, Parquet / S3, Linux</td>
+    <td>Django, Play Framework, Angular, Next.js, REST APIs, PostgreSQL, MySQL, Redis, Celery, Docker, Parquet / S3, Linux</td>
   </tr>
   <tr>
     <td><strong>ML &amp; Ranking</strong></td>
-    <td>PyTorch, Transformers, CLIP, scikit-learn, Pandas, NumPy</td>
+    <td>PyTorch, Transformers, BGE / dense retrieval, CLIP, LLM post-ranking, scikit-learn, Pandas, NumPy</td>
   </tr>
   <tr>
     <td><strong>Evaluation</strong></td>
