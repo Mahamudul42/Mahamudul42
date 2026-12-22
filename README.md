@@ -36,54 +36,36 @@ I am currently exploring **2027 research, applied ML, and software engineering i
 
 ### Selected Work
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
       <strong><a href="https://poprox.ai/">POPROX Platform Engineering</a></strong><br/>
-      <sub>NSF-funded news personalization platform · GroupLens</sub>
-      <p>
-        I work across POPROX's storage layer, web APIs, domain models, and recommendation pipelines. My work includes Reciprocal Rank Fusion, duplicate-safe newsletter assembly, LLM post-ranking with deterministic fallbacks, and Parquet/S3 dataset exports.
-      </p>
-      <p>
-        <strong>64 pull requests authored (41 merged)</strong> across the <code>CCRI-POPROX</code> repositories.<br/>
-        <a href="https://github.com/search?q=is%3Apr+author%3AMahamudul42+org%3ACCRI-POPROX&type=pullrequests">Browse authored PRs</a> · <a href="https://poprox.ai/">Platform site</a>
-      </p>
+      <sub>NSF-funded news personalization platform · GroupLens</sub><br/><br/>
+      I work across POPROX's storage layer, web APIs, domain models, and recommendation pipelines. Contributions include Reciprocal Rank Fusion, duplicate-safe newsletter assembly, LLM post-ranking with deterministic fallbacks, and Parquet/S3 dataset exports.<br/><br/>
+      <strong>64 pull requests authored (41 merged)</strong> across POPROX.<br/>
+      <a href="https://github.com/search?q=is%3Apr+author%3AMahamudul42+org%3ACCRI-POPROX&type=pullrequests">Browse authored PRs</a> · <a href="https://poprox.ai/">Platform site</a>
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/Mahamudul42/pixu">PIXU: Personalized News Images</a></strong><br/>
-      <sub>CLIP-based visual preference modeling · Live field deployment</sub>
-      <p>
-        A post-ranker that learns a reader's visual preferences from click history and selects one preview image per article without altering article ranking. Reached <strong>68.1% accuracy (AUC 0.783)</strong> on MIND-Large versus 35.7% for popularity and 63.0% for the best classical baseline.
-      </p>
-      <p>
-        Deployed on POPROX for five weeks across <strong>163 users and 5,567 deliveries</strong>.<br/>
-        <a href="https://github.com/Mahamudul42/pixu">Repository</a>
-      </p>
+      <sub>CLIP-based visual preference modeling · Live field deployment</sub><br/><br/>
+      A post-ranker that learns a reader's visual preferences from click history and picks one preview image per article without changing article order. Reached <strong>68.1% accuracy (AUC 0.783)</strong> on MIND-Large versus 35.7% for popularity and 63.0% for the best classical baseline.<br/><br/>
+      Deployed on POPROX for five weeks across <strong>163 users and 5,567 deliveries</strong>.<br/>
+      <a href="https://github.com/Mahamudul42/pixu">Repository</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/Mahamudul42/earn">EARN</a> &amp; <a href="https://github.com/mahamudul4/poprox-entity-recommender">Entity-Aware News</a></strong><br/>
-      <sub>Preference elicitation &amp; multi-signal ranking</sub>
-      <p>
-        <strong>EARN</strong> is a study platform where readers write open-ended feedback on personalized newsletters under three elicitation conditions, scored on a five-dimension actionability rubric. The <strong>entity-aware recommender</strong> fuses NRMS click scores, topic ratings, article feedback, and entity preferences via reliability-weighted RRF into 15-article newsletters.
-      </p>
-      <p>
-        <a href="https://github.com/Mahamudul42/earn">EARN code</a> · <a href="https://github.com/mahamudul4/poprox-entity-recommender">Entity recommender</a> · <a href="https://github.com/Mahamudul42/poprox_newsletter">Newsletter prototypes</a>
-      </p>
+      <sub>Preference elicitation &amp; multi-signal ranking</sub><br/><br/>
+      <strong>EARN</strong> is a study platform where readers write open-ended feedback on personalized newsletters under three prompting conditions, scored on a five-dimension actionability rubric. The <strong>entity-aware recommender</strong> combines NRMS click scores, topic ratings, article feedback, and entity preferences via reliability-weighted RRF into 15-article newsletters.<br/><br/>
+      <a href="https://github.com/Mahamudul42/earn">EARN code</a> · <a href="https://github.com/mahamudul4/poprox-entity-recommender">Entity recommender</a> · <a href="https://github.com/Mahamudul42/poprox_newsletter">Newsletter prototypes</a>
     </td>
     <td width="50%" valign="top">
       <strong>Independent Products</strong><br/>
-      <sub>Full-stack tools built outside research</sub>
-      <p>
-        <strong><a href="https://reviewinn.com/">ReviewInn</a></strong> — Community review platform with interest- and follow-based discovery (PostgreSQL, Redis, Celery, Docker).
-      </p>
-      <p>
-        <strong><a href="https://researchar.com/">ResearchAR</a></strong> — Research paper and collaborator discovery built on OpenAlex metadata (Next.js, Django, PostgreSQL).
-      </p>
-      <p>
-        <strong><a href="https://personainn.com/">PersonaInn</a></strong> — Interactive explainers and small prototypes for BM25, BPR, two-tower retrieval, MMR, and IPS (<a href="https://github.com/mahamudul4/personainn">Code</a>).
-      </p>
+      <sub>Full-stack tools built outside research</sub><br/><br/>
+      <strong><a href="https://reviewinn.com/">ReviewInn</a></strong> — Community review platform with interest- and follow-based discovery (PostgreSQL, Redis, Celery, Docker).<br/><br/>
+      <strong><a href="https://researchar.com/">ResearchAR</a></strong> — Paper and collaborator discovery built on OpenAlex metadata (Next.js, Django, PostgreSQL).<br/><br/>
+      <strong><a href="https://personainn.com/">PersonaInn</a></strong> — Interactive explainers and prototypes for BM25, BPR, two-tower retrieval, MMR, and IPS (<a href="https://github.com/mahamudul4/personainn">Code</a>).
     </td>
   </tr>
 </table>
@@ -110,12 +92,24 @@ I am currently exploring **2027 research, applied ML, and software engineering i
 
 ### Stack & Methods
 
-| Area | Tools & Focus |
-| --- | --- |
-| **Languages** | Python, Java, C/C++, TypeScript, SQL |
-| **Backend & Data** | Django, Next.js, REST APIs, PostgreSQL, Redis, Celery, Docker, Parquet / S3, Linux |
-| **ML & Ranking** | PyTorch, Transformers, CLIP, scikit-learn, Pandas, NumPy |
-| **Evaluation** | Offline ranking metrics, A/B testing, randomized field studies, user-study rubrics |
+<table width="100%">
+  <tr>
+    <td width="22%"><strong>Languages</strong></td>
+    <td width="78%">Python, Java, C/C++, TypeScript, SQL</td>
+  </tr>
+  <tr>
+    <td><strong>Backend &amp; Data</strong></td>
+    <td>Django, Next.js, REST APIs, PostgreSQL, Redis, Celery, Docker, Parquet / S3, Linux</td>
+  </tr>
+  <tr>
+    <td><strong>ML &amp; Ranking</strong></td>
+    <td>PyTorch, Transformers, CLIP, scikit-learn, Pandas, NumPy</td>
+  </tr>
+  <tr>
+    <td><strong>Evaluation</strong></td>
+    <td>Offline ranking metrics, A/B testing, randomized field studies, user-study rubrics</td>
+  </tr>
+</table>
 
 ---
 
